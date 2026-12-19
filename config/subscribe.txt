@@ -7,6 +7,14 @@
 
 
 
+# Input subscriptions for this fork: one public M3U/TXT URL per line, before
+# [WHITELIST]. Guovin will collect these, validate/speed-test them, then publish
+# our own generated result.m3u. Add more reliable sources here if coverage is low.
+# vbskycn/iptv (IPv4)
+https://live.zbds.top/tv/iptv4.m3u
+# suxuang/myIPTV curated IPv4 list, via the mirror URL recommended by its README
+https://gh-proxy.org/raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
+
 [WHITELIST]
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
 # This is the whitelist for subscription sources. Subscription sources in the whitelist will not participate in speed testing and will always be retained at the front of the results.
