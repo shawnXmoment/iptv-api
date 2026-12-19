@@ -8,9 +8,17 @@
 
 
 # Input subscriptions for this fork: one public M3U/TXT URL per line, before
-# [WHITELIST]. Guovin will collect these, validate/speed-test them, then publish
-# our own generated result.m3u. Add more reliable sources here if coverage is low.
-# vbskycn/iptv (IPv4)
+# [WHITELIST]. Guovin collects/validates/speed-tests them and publishes our own
+# generated result.m3u. Master demo.txt only had 77 lines and our earlier two
+# inputs produced just 56 channels / 129 streams. These mirror the larger input
+# set from upstream's gd branch so more candidates/channels are available.
+# iptv-org China country/stream lists
+https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/countries/cn.m3u
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
+# kimwang1978/collect-tv-txt additional output
+https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt
+# vbskycn/iptv: GitHub source list and the directly verified public IPv4 M3U
+https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
 https://live.zbds.top/tv/iptv4.m3u
 # suxuang/myIPTV curated IPv4 list, via the mirror URL recommended by its README
 https://gh-proxy.org/raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
